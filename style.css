@@ -1,0 +1,162 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #081321;
+    color: #eaf2ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #0d1d30;
+    position: sticky;
+    top: 0;
+}
+
+.brand {
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: #72d6ff;
+}
+
+nav a {
+    color: #d8e8f8;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    padding: 85px 10%;
+    background: linear-gradient(120deg, #102b48, #0b1728);
+    min-height: 350px;
+}
+
+.tag {
+    color: #72d6ff;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #72d6ff;
+}
+
+.hero p {
+    max-width: 520px;
+    color: #c2d2e4;
+}
+
+.primary,
+button {
+    display: inline-block;
+    background: #21a9d6;
+    color: #061522;
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 17px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+main section:not(.hero) {
+    padding: 45px 8%;
+    scroll-margin-top: 70px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.cards article,
+.tool {
+    background: #10243a;
+    border: 1px solid #24415c;
+    border-radius: 13px;
+    padding: 20px;
+}
+
+.cards h3,
+.tool h3 {
+    color: #82ddff;
+    margin-top: 0;
+}
+
+.tool {
+    margin: 16px 0;
+}
+
+.muted {
+    color: #a9bfd4;
+    font-size: 0.9rem;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid #45627e;
+    background: #071525;
+    color: white;
+    margin: 12px 0;
+}
+
+button {
+    margin: 5px 0;
+}
+
+#passwordResult {
+    font-weight: bold;
+}
+
+.habits li {
+    margin: 9px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0d1d30;
+    color: #a9bfd4;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    header {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 14px 0 0;
+    }
+
+    .hero {
+        padding: 60px 8%;
+    }
+}
