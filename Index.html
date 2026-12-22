@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberShield | Cyber Safety Learning</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">🛡️ CyberShield</div><nav><a href="#learn">Learn</a><a href="#tools">Safety Tools</a><a href="#quiz">Quiz</a></nav></header>
+<main>
+<section class="hero"><p class="tag">STAY ALERT • STAY SECURE</p><h1>Your first layer of<br><span>cyber defence.</span></h1>
+<p>Learn to recognize common online threats and make safer digital decisions.</p><a class="primary" href="#learn">Explore cyber safety</a></section>
+<section id="learn"><h2>Know the threats</h2><div class="cards">
+<article><h3>🎣 Phishing</h3><p>Fraudulent messages or websites designed to trick people into sharing sensitive information. Check the sender and destination before clicking.</p></article>
+<article><h3>🦠 Malware</h3><p>Malicious software that can disrupt devices or access data. Keep software updated and install apps only from trusted sources.</p></article>
+<article><h3>🔐 Weak passwords</h3><p>Short or reused passwords are easier to guess. Use long, unique passwords and enable multi-factor authentication.</p></article>
+<article><h3>📶 Unsafe networks</h3><p>Public networks may not protect your information. Avoid sensitive activities on untrusted Wi-Fi and use secure connections.</p></article>
+</div></section>
+<section id="tools"><h2>Safety tools</h2><div class="tool">
+<h3>Password strength estimator</h3><p class="muted">Your password is checked only in this browser; it is not uploaded or saved.</p>
+<input id="password" type="password" placeholder="Enter a sample password" autocomplete="off">
+<button onclick="checkPassword()">Check strength</button><p id="passwordResult" aria-live="polite"></p>
+</div><div class="tool">
+<h3>Suspicious link checklist</h3><p>Paste a URL to see basic warning signs. This is an educational check, not a malware scan or guarantee of safety.</p>
+<input id="url" type="text" placeholder="https://example.com">
+<button onclick="checkUrl()">Check link signs</button><ul id="urlResult"></ul>
+</div></section>
+<section id="quiz"><h2>Test your knowledge</h2><div class="tool">
+<p id="question"></p><div id="answers"></div><p id="quizFeedback" aria-live="polite"></p>
+<button id="next" onclick="nextQuestion()">Next question</button><p id="score"></p>
+</div></section>
+<section><h2>Everyday security habits</h2><ul class="habits"><li>Turn on multi-factor authentication.</li><li>Update your operating system and apps.</li><li>Never share one-time passwords.</li><li>Verify unexpected requests through a trusted channel.</li><li>Back up important files regularly.</li><li>Report suspicious messages to the relevant service or IT team.</li></ul></section>
+</main><footer>CyberShield • Educational project • Use technology safely</footer>
+<script src="script.js"></script>
+</body></html>
